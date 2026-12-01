@@ -15,4 +15,4 @@ npm run dev
 
 推送到 `main` 后，GitHub Actions 构建并发布 `dist/client` 到 GitHub Pages。
 
-当前版本v3.0.1（2026-11）。网站内容由源码仓库的`scripts/export_site_content.py`从LaTeX书稿和程序单向导出到`src/content/*.json`与`public/figures/`，不在网站中另行编辑。下载地址维护于`src/content/release.js`；PDF与程序包放在GitHub Release。第二版v2.0.0于2026-11-03撤下（Release转为草稿），并于2026-11-12删除旧Release。
+当前版本 v3.0.2（2026-12-01）更新了官网地址，程序包沿用 v3.0.1。网站内容由源码仓库的`scripts/export_site_content.py`从LaTeX书稿和程序单向导出到`src/content/*.json`与`public/figures/`，不在网站中另行编辑。下载地址维护于`src/content/release.js`；PDF与程序包放在GitHub Release。第二版v2.0.0于2026-11-03撤下（Release转为草稿），并于2026-11-12删除旧Release。

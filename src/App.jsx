@@ -237,12 +237,12 @@ function Materials() {
           <article id="updates">
             <GithubLogo size={34} />
             <h3>勘误与反馈</h3>
-            <p>{release.version} 于 2026 年 11 月发布。发现错误或有建议，请在 GitHub 上留言。</p>
+            <p>{release.version} 于 {release.date} 发布。发现错误或有建议，请在 GitHub 上留言。</p>
             <a href={`${repositoryUrl}/issues`} target="_blank" rel="noreferrer">提交或查看反馈 <ArrowRight size={18} /></a>
           </article>
         </div>
         <p className="download-note">
-          程序包：<a href={release.code}>StructuralEstimation_Code_{release.version}.zip</a>。版本说明与文件校验值见 <a href={release.url}>GitHub Release</a>。
+          程序包：<a href={release.code}>StructuralEstimation_Code_{release.codeVersion}.zip</a>。版本说明与文件校验值见 <a href={release.url}>GitHub Release</a>。
         </p>
       </div>
     </section>

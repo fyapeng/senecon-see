@@ -14,7 +14,7 @@ export function CodePage() {
           <p>
             配套程序演示主要模型的计算与估计。Python 是权威实现，主要用 NumPy 和 SciPy，需要自动微分的地方用 JAX；许多计算另有独立写成的 Julia 实现，可用配套测试核对两种语言的结果。全书共 {nModules} 个 Python 模块，具体实现、输入数据与适用范围见各章说明。
           </p>
-          <a className="button button-gold small" href={release.code}><Code size={20} /> 下载程序包（{release.version}）</a>
+          <a className="button button-gold small" href={release.code}><Code size={20} /> 下载程序包（{release.codeVersion}）</a>
         </header>
 
         <section className="chapter-block">
